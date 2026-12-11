@@ -1,0 +1,11 @@
+# Quy ước kiểm được cho Lịch theo phòng
+- Điều hướng chính có nút Lịch theo phòng và tiêu đề màn tương ứng.
+- Bộ chọn phòng dùng ID và tên trả về từ GET /api/rooms.
+- Mỗi dòng chỉ thuộc phòng được chọn và chỉ gồm lịch chưa hủy.
+- Danh sách xếp ngày tăng dần, cùng ngày xếp theo giờ bắt đầu.
+- Mỗi lịch hiện nội dung, người đặt, ngày và khoảng giờ.
+- Ngày giờ theo cùng cách định dạng với Lịch của tôi.
+- Tái dùng lớp thẻ, nút và trạng thái có sẵn để đồng nhất giao diện.
+- Có thông báo khi tải, lỗi API và khi phòng không có lịch.
+- Màn chỉ đọc, không có nút sửa, hủy hoặc yêu cầu ghi dữ liệu.
+- Phòng họp, Đặt phòng và Lịch của tôi vẫn mở và dùng được.
